@@ -1,0 +1,5 @@
+{
+  "name": "AI Course Maker",
+  "description": "A one-click tool that builds a complete, publishable online course (outline, lesson scripts, slide notes, quizzes, downloadable PDFs and video shot lists) from a short brief — using curated public resources and AI.",
+  "requestFramePermissions": []
+}
